@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use or reference this software, please cite the repository and version used."
+type: software
+title: "PlasmaGuard"
+authors:
+  - family-names: Zarif
+    given-names: Hasanul H.
+repository-code: "https://github.com/AgentZarif/plasmaguard"
+license: MIT
+abstract: >-
+  A software project maintained by Hasanul H. Zarif.
